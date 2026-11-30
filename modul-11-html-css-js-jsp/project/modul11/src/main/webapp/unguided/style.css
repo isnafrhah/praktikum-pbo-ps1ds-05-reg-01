@@ -1,0 +1,174 @@
+
+/* Pengaturan dasar halaman */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #edf2f7;
+    color: #26384a;
+    margin: 0;
+    padding: 30px;
+}
+
+/* Container utama */
+.container {
+    max-width: 950px;
+    margin: auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Header halaman */
+header {
+    background-color: #253b50;
+    color: white;
+    padding: 25px;
+    border-radius: 9px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    margin: 10px 0;
+}
+
+header h2 {
+    color: #d5e3f0;
+    font-size: 19px;
+}
+
+header p {
+    line-height: 1.6;
+}
+
+.label-header {
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+/* Judul bagian */
+section h2 {
+    color: #294b6b;
+    margin-top: 25px;
+}
+
+/* Tabel evaluasi */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th {
+    background-color: #345c7d;
+    color: white;
+    padding: 14px;
+    border: 1px solid #d0dce6;
+}
+
+td {
+    padding: 13px;
+    border: 1px solid #d0dce6;
+    text-align: center;
+}
+
+/* Menyorot baris Random Forest */
+#random-forest {
+    background-color: #dff1e5;
+    font-weight: bold;
+}
+
+/* Kesimpulan */
+.kesimpulan {
+    margin-top: 25px;
+}
+
+.kesimpulan li {
+    margin-bottom: 12px;
+    line-height: 1.5;
+}
+
+/* Penanda kata terbaik */
+.terbaik {
+    background-color: #fff1a8;
+    font-style: italic;
+    padding: 3px 5px;
+}
+
+/* Dokumentasi */
+.dokumentasi {
+    margin-top: 25px;
+}
+
+a {
+    color: #28649a;
+    font-weight: bold;
+}
+
+/* Form pencarian */
+.form-container {
+    background-color: #edf1f5;
+    padding: 22px;
+    margin-top: 25px;
+    border-radius: 10px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group > label {
+    display: block;
+    margin-bottom: 9px;
+    font-weight: bold;
+}
+
+input[type="text"],
+select {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #bdcbd8;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.pilihan {
+    margin-bottom: 8px;
+}
+
+.pilihan label {
+    display: inline;
+    font-weight: normal;
+}
+
+.form-actions {
+    display: flex;
+    gap: 10px;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn-reset {
+    background-color: #cbd5df;
+    color: #26384a;
+}
+
+.btn-submit {
+    background-color: #345c7d;
+    color: white;
+}
+
+/* Hasil JavaScript */
+.hasil-javascript {
+    background-color: #e8f0f7;
+    padding: 18px;
+    margin-top: 25px;
+    border-radius: 9px;
+    line-height: 1.6;
+    font-weight: bold;
+}

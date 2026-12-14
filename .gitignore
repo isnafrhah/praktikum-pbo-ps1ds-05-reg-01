@@ -41,3 +41,5 @@ desktop.ini
 .classpath
 .settings/
 /modul-02-intro/modul_02_intro/target/
+
+**/target/
